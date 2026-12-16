@@ -1,0 +1,398 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TANBU EXPLORE</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f8f3;
+  color: #183d32;
+}
+
+header {
+  background: #174b3b;
+  color: white;
+  padding: 24px 15px;
+  text-align: center;
+}
+
+header h1 {
+  letter-spacing: 3px;
+  margin: 0;
+  font-size: 27px;
+}
+
+header p {
+  margin-bottom: 0;
+  color: #d7eadc;
+}
+
+nav {
+  background: #23664e;
+  text-align: center;
+  padding: 13px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 12px;
+  font-size: 14px;
+}
+
+.hero {
+  text-align: center;
+  padding: 30px 18px 15px;
+}
+
+.hero h2 {
+  font-size: 26px;
+  margin-bottom: 8px;
+}
+
+.hero p {
+  line-height: 1.6;
+  color: #557166;
+}
+
+.map-section {
+  max-width: 650px;
+  margin: auto;
+  padding: 15px;
+}
+
+.map-title {
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.map-title h2 {
+  margin-bottom: 5px;
+}
+
+.map-title p {
+  color: #678075;
+  font-size: 13px;
+}
+
+.map {
+  position: relative;
+  height: 550px;
+  max-width: 440px;
+  margin: auto;
+  overflow: hidden;
+  border-radius: 24px;
+  background:
+    radial-gradient(ellipse at 15% 15%, #d9edcf, transparent 50%),
+    linear-gradient(145deg, #d8eee6, #b8dfd7);
+  border: 2px solid #d0e4d8;
+}
+
+.land {
+  position: absolute;
+  width: 72%;
+  height: 92%;
+  left: 14%;
+  top: 4%;
+}
+
+.land svg {
+  width: 100%;
+  height: 100%;
+}
+
+.sea-label {
+  position: absolute;
+  color: #559a9b;
+  font-size: 11px;
+  font-style: italic;
+  letter-spacing: 1px;
+}
+
+.sea-left {
+  left: 3%;
+  bottom: 28%;
+}
+
+.sea-right {
+  right: 3%;
+  bottom: 22%;
+}
+
+.map-label {
+  position: absolute;
+  top: 10px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  color: #39705b;
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+.bubble {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  border: 2px solid white;
+  background: #267653;
+  color: white;
+  border-radius: 30px;
+  min-width: 82px;
+  padding: 8px 9px;
+  font-size: 10px;
+  font-weight: bold;
+  box-shadow: 0 3px 9px #245b4533;
+  cursor: pointer;
+  z-index: 2;
+}
+
+.bubble:nth-of-type(even) {
+  background: #d28a42;
+}
+
+.bubble:focus,
+.bubble:hover,
+.bubble.active {
+  background: #153f32;
+  outline: 3px solid #f3d18c;
+  z-index: 5;
+}
+
+.b1 { left: 49%; top: 14%; }
+.b2 { left: 31%; top: 29%; }
+.b3 { left: 24%; top: 75%; }
+.b4 { left: 46%; top: 87%; }
+.b5 { left: 48%; top: 48%; }
+.b6 { left: 58%; top: 61%; }
+.b7 { left: 78%; top: 35%; }
+.b8 { left: 27%; top: 43%; }
+.b9 { left: 72%; top: 48%; }
+.b10 { left: 64%; top: 25%; }
+.b11 { left: 62%; top: 76%; }
+.b12 { left: 76%; top: 62%; }
+
+.detail {
+  display: none;
+  margin: 20px auto;
+  max-width: 440px;
+  padding: 22px;
+  border-radius: 18px;
+  background: white;
+  box-shadow: 0 5px 20px #244e3515;
+  border: 1px solid #dce9df;
+}
+
+.detail h2 {
+  color: #1c6949;
+  margin-top: 0;
+}
+
+.detail p {
+  line-height: 1.6;
+  color: #62776c;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag {
+  background: #e7f3e9;
+  color: #276345;
+  padding: 8px 11px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.close {
+  background: #1c6949;
+  color: white;
+  border: 0;
+  border-radius: 20px;
+  padding: 10px 18px;
+  margin-top: 15px;
+}
+
+.about {
+  padding: 30px 22px;
+  text-align: center;
+  line-height: 1.8;
+}
+
+footer {
+  background: #174b3b;
+  color: white;
+  text-align: center;
+  padding: 22px;
+  font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>TANBU EXPLORE</h1>
+  <p>One District, Many Stories.</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#explore">Explore</a>
+  <a href="#about">About</a>
+</nav>
+
+<section class="hero" id="home">
+  <h2>Discover Tanah Bumbu</h2>
+  <p>
+    Temukan keindahan alam, budaya, tradisi,
+    kuliner, dan potensi lokal Tanah Bumbu.
+  </p>
+</section>
+
+<section class="map-section" id="explore">
+
+  <div class="map-title">
+    <h2>Explore the Map</h2>
+    <p>Pilih bubble kecamatan untuk menjelajahi ceritanya.</p>
+  </div>
+
+  <div class="map">
+
+    <div class="map-label">KABUPATEN TANAH BUMBU</div>
+
+    <div class="land">
+      <svg viewBox="0 0 300 500" preserveAspectRatio="none">
+        <path
+          d="M112 10
+          L190 25 L224 70 L207 112
+          L249 155 L231 204 L260 250
+          L238 302 L253 351 L215 390
+          L201 445 L158 482 L111 465
+          L83 430 L49 402 L39 354
+          L18 310 L40 262 L27 218
+          L52 174 L41 130 L69 87
+          L72 45 Z"
+          fill="#b5d59a"
+          stroke="#67966d"
+          stroke-width="4"
+          stroke-linejoin="round"
+        />
+        <path
+          d="M75 80 Q120 110 180 90
+          M45 200 Q120 220 235 190
+          M45 310 Q130 330 240 300
+          M80 410 Q140 390 210 425"
+          fill="none"
+          stroke="#8cb783"
+          stroke-width="2"
+          stroke-dasharray="5 5"
+        />
+        <path
+          d="M150 30 Q135 120 160 180
+          T145 320 T170 460"
+          fill="none"
+          stroke="#80b6a1"
+          stroke-width="4"
+        />
+      </svg>
+    </div>
+
+    <span class="sea-label sea-left">Coastal area</span>
+    <span class="sea-label sea-right">South Kalimantan</span>
+
+    <button class="bubble b1" onclick="showDistrict('Mantewe')">Mantewe</button>
+    <button class="bubble b2" onclick="showDistrict('Teluk Kepayang')">Teluk Kepayang</button>
+    <button class="bubble b3" onclick="showDistrict('Satui')">Satui</button>
+    <button class="bubble b4" onclick="showDistrict('Angsana')">Angsana</button>
+    <button class="bubble b5" onclick="showDistrict('Kusan Hulu')">Kusan Hulu</button>
+    <button class="bubble b6" onclick="showDistrict('Kuranji')">Kuranji</button>
+    <button class="bubble b7" onclick="showDistrict('Simpang Empat')">Simpang Empat</button>
+    <button class="bubble b8" onclick="showDistrict('Sungai Loban')">Sungai Loban</button>
+    <button class="bubble b9" onclick="showDistrict('Karang Bintang')">Karang Bintang</button>
+    <button class="bubble b10" onclick="showDistrict('Batulicin')">Batulicin</button>
+    <button class="bubble b11" onclick="showDistrict('Kusan Hilir')">Kusan Hilir</button>
+    <button class="bubble b12" onclick="showDistrict('Kusan Tengah')">Kusan Tengah</button>
+
+  </div>
+
+  <div class="detail" id="detail">
+    <h2 id="districtName"></h2>
+    <p id="districtText"></p>
+
+    <h3>Discover more</h3>
+    <div class="tags">
+      <span class="tag">Wisata</span>
+      <span class="tag">Budaya</span>
+      <span class="tag">Kuliner</span>
+      <span class="tag">Kerajinan</span>
+      <span class="tag">UMKM</span>
+    </div>
+
+    <button class="close" onclick="closeDetail()">Tutup</button>
+  </div>
+
+</section>
+
+<section class="about" id="about">
+  <h2>About TANBU EXPLORE</h2>
+  <p>
+    TANBU EXPLORE adalah platform digital
+    untuk memperkenalkan potensi pariwisata,
+    kekayaan budaya, dan produk lokal
+    dari seluruh kecamatan di Kabupaten Tanah Bumbu.
+  </p>
+</section>
+
+<footer>
+  <p>© 2026 TANBU EXPLORE</p>
+  <p>Explore the Beauty, Discover the Culture.</p>
+</footer>
+
+<script>
+function showDistrict(name) {
+  document.getElementById("detail").style.display = "block";
+
+  document.getElementById("districtName").textContent =
+    name;
+
+  document.getElementById("districtText").textContent =
+    "Selamat datang di Kecamatan " + name +
+    ". Jelajahi informasi wisata, budaya, kuliner, kerajinan, dan UMKM lokal.";
+
+  document.querySelectorAll(".bubble").forEach(button => {
+    button.classList.toggle(
+      "active",
+      button.textContent === name
+    );
+  });
+
+  document.getElementById("detail").scrollIntoView({
+    behavior: "smooth",
+    block: "nearest"
+  });
+}
+
+function closeDetail() {
+  document.getElementById("detail").style.display = "none";
+
+  document.querySelectorAll(".bubble").forEach(button => {
+    button.classList.remove("active");
+  });
+}
+</script>
+
+</body>
+</html>
