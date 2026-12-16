@@ -1,0 +1,483 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kusan Hilir | TANBU EXPLORE</title>
+  <meta name="description" content="Jelajahi wisata, budaya, dan pesona Kusan Hilir, Tanah Bumbu.">
+
+  <style>
+    :root {
+      --green: #087f5b;
+      --dark: #075b49;
+      --blue: #168aad;
+      --light: #eaf8f4;
+      --text: #183b35;
+      --muted: #647b75;
+      --white: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      color: var(--text);
+      background: #f5fbf9;
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    header {
+      background: linear-gradient(120deg, #075b49, #087f8c);
+      color: white;
+      padding: 18px 7%;
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: 1px;
+    }
+
+    .brand span {
+      color: #a8f0d5;
+    }
+
+    .back {
+      border: 1px solid #ffffff88;
+      padding: 9px 15px;
+      border-radius: 30px;
+      font-size: 13px;
+      transition: .2s;
+    }
+
+    .back:hover {
+      background: white;
+      color: var(--dark);
+    }
+
+    .hero {
+      padding: 75px 7%;
+      color: white;
+      background:
+        radial-gradient(circle at 85% 20%, #8be2cf66, transparent 28%),
+        linear-gradient(130deg, #075b49, #087f8c 65%, #168aad);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-content {
+      max-width: 700px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .tag {
+      display: inline-block;
+      background: #ffffff25;
+      border: 1px solid #ffffff55;
+      padding: 7px 14px;
+      border-radius: 30px;
+      font-size: 12px;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-size: clamp(38px, 8vw, 65px);
+      line-height: 1.08;
+      margin-bottom: 18px;
+    }
+
+    .hero p {
+      max-width: 550px;
+      color: #e1fff5;
+      font-size: 16px;
+    }
+
+    .hero-button {
+      display: inline-block;
+      margin-top: 25px;
+      background: white;
+      color: var(--dark);
+      padding: 12px 20px;
+      border-radius: 30px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .hero-button:hover {
+      transform: translateY(-3px);
+    }
+
+    .container {
+      width: min(1100px, 88%);
+      margin: auto;
+    }
+
+    .intro {
+      margin-top: -25px;
+      position: relative;
+      z-index: 2;
+      background: white;
+      padding: 25px;
+      border-radius: 18px;
+      box-shadow: 0 12px 35px #124b3b12;
+    }
+
+    .intro h2 {
+      color: var(--green);
+      margin-bottom: 8px;
+    }
+
+    .section {
+      padding: 65px 0 10px;
+    }
+
+    .section-heading {
+      margin-bottom: 25px;
+    }
+
+    .section-heading small {
+      color: var(--blue);
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+
+    .section-heading h2 {
+      font-size: 29px;
+      margin-top: 5px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      margin-top: 7px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .card {
+      background: white;
+      border: 1px solid #e1eee9;
+      padding: 23px;
+      border-radius: 17px;
+      box-shadow: 0 7px 25px #164b3b09;
+      transition: .25s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 28px #164b3b18;
+    }
+
+    .card-icon {
+      width: 48px;
+      height: 48px;
+      display: grid;
+      place-items: center;
+      border-radius: 14px;
+      background: var(--light);
+      font-size: 25px;
+      margin-bottom: 15px;
+    }
+
+    .card h3 {
+      margin-bottom: 8px;
+      color: var(--dark);
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .info {
+      margin-top: 20px;
+      padding: 22px;
+      border-radius: 17px;
+      background: linear-gradient(120deg, #e5f8f1, #e5f5fb);
+    }
+
+    .info h3 {
+      color: var(--dark);
+      margin-bottom: 7px;
+    }
+
+    .food-card {
+      background: linear-gradient(120deg, #087f5b, #168aad);
+      color: white;
+      border-radius: 20px;
+      padding: 28px;
+      margin-top: 18px;
+    }
+
+    .food-card p {
+      color: #e6fff7;
+      margin-top: 8px;
+    }
+
+    .gallery-note {
+      background: white;
+      border: 1px dashed #9acfc0;
+      border-radius: 16px;
+      padding: 25px;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    .gallery-note strong {
+      display: block;
+      color: var(--green);
+      margin-bottom: 5px;
+    }
+
+    .source {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 20px;
+    }
+
+    .source a {
+      color: var(--blue);
+      text-decoration: underline;
+    }
+
+    footer {
+      margin-top: 70px;
+      padding: 30px 7%;
+      text-align: center;
+      background: #064d40;
+      color: #d9f5eb;
+      font-size: 13px;
+    }
+
+    footer strong {
+      color: white;
+    }
+
+    @media (max-width: 650px) {
+      .hero {
+        padding: 60px 7%;
+      }
+
+      .cards {
+        grid-template-columns: 1fr;
+      }
+
+      .section {
+        padding-top: 48px;
+      }
+
+      .section-heading h2 {
+        font-size: 25px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <nav class="nav">
+      <a class="brand" href="index.html">TANBU <span>EXPLORE.</span></a>
+      <a class="back" href="index.html">← Kembali ke Beranda</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <span class="tag">JELAJAHI TANAH BUMBU</span>
+      <h1>Kusan Hilir</h1>
+      <p>
+        Menyusuri pesona pesisir Pagatan, mengenal tradisi,
+        dan menemukan cerita budaya yang hidup di Tanah Bumbu.
+      </p>
+      <a href="#jelajahi" class="hero-button">Mulai Menjelajah ↓</a>
+    </div>
+  </section>
+
+  <main class="container">
+
+    <section class="intro">
+      <h2>Selamat Datang di Kusan Hilir!</h2>
+      <p>
+        Kusan Hilir merupakan salah satu kecamatan di Kabupaten
+        Tanah Bumbu, Kalimantan Selatan. Kawasan Pagatan dikenal
+        dengan kehidupan pesisir, warisan budaya, dan tradisi
+        masyarakat yang dekat dengan laut.
+      </p>
+    </section>
+
+    <section class="section" id="jelajahi">
+      <div class="section-heading">
+        <small>Discover the beauty</small>
+        <h2>Jelajahi Kusan Hilir</h2>
+        <p>Temukan beberapa daya tarik yang bisa kamu kenali.</p>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <div class="card-icon">🏖️</div>
+          <h3>Pantai Pagatan</h3>
+          <p>
+            Kawasan pesisir yang menjadi salah satu ikon Pagatan.
+            Pengunjung dapat menikmati suasana pantai dan
+            pemandangan senja.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">🌊</div>
+          <h3>Pantai Rindu Alam</h3>
+          <p>
+            Salah satu destinasi pantai yang tercatat dalam
+            daftar objek wisata Kecamatan Kusan Hilir.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">🏛️</div>
+          <h3>Makam Raja-Raja Pagatan</h3>
+          <p>
+            Situs sejarah yang menyimpan jejak kerajaan pesisir
+            dan sejarah masyarakat Pagatan.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">🧭</div>
+          <h3>Wisata Sejarah</h3>
+          <p>
+            Kusan Hilir juga memiliki sejumlah situs sejarah
+            dan religi yang menarik untuk dikenali lebih jauh.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <small>Culture & tradition</small>
+        <h2>Budaya dan Tradisi</h2>
+        <p>Warisan budaya yang menjadi bagian dari identitas pesisir.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🎉</div>
+        <h3>Mappanre Ri Tasi'e</h3>
+        <p>
+          Tradisi masyarakat Bugis Pagatan sebagai ungkapan
+          rasa syukur atas hasil laut. Tradisi ini menjadi
+          bagian penting dari kegiatan budaya di kawasan
+          Pantai Pagatan.
+        </p>
+      </div>
+
+      <div class="info">
+        <h3>✨ Tahukah Kamu?</h3>
+        <p>
+          Mappanre Ri Tasi'e juga dikenal melalui rangkaian
+          pesta pantai yang menghadirkan kegiatan seni budaya
+          dan aktivitas masyarakat.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <small>Local taste</small>
+        <h2>Rasa Khas Pesisir</h2>
+        <p>Kenali kekayaan kuliner yang lekat dengan kehidupan laut.</p>
+      </div>
+
+      <div class="food-card">
+        <h3>🐟 Pentol Ikan Pagatan</h3>
+        <p>
+          Salah satu kuliner berbahan ikan yang dikenal di kawasan
+          Pagatan. Kamu dapat menjumpainya sebagai bagian dari
+          pengalaman kuliner pesisir.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <small>Local creativity</small>
+        <h2>Kerajinan dan Produk Lokal</h2>
+        <p>Produk lokal ikut membawa cerita dan identitas daerah.</p>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <div class="card-icon">🧵</div>
+          <h3>Tenun Pagatan</h3>
+          <p>
+            Kerajinan tenun yang dikenal sebagai salah satu
+            produk budaya dan cendera mata dari kawasan Pagatan.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">🛍️</div>
+          <h3>Produk UMKM</h3>
+          <p>
+            Beragam produk lokal dan olahan hasil laut menjadi
+            bagian dari potensi ekonomi masyarakat setempat.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <small>Photo stories</small>
+        <h2>Galeri Kusan Hilir</h2>
+        <p>Dokumentasi visual keindahan dan aktivitas masyarakat.</p>
+      </div>
+
+      <div class="gallery-note">
+        <strong>📸 Galeri Segera Hadir</strong>
+        Foto-foto Pantai Pagatan, tradisi, dan kehidupan
+        masyarakat akan ditambahkan pada tahap berikutnya.
+      </div>
+    </section>
+
+    <p class="source">
+      Referensi informasi:
+      <a href="https://ksatria.tanahbumbukab.go.id/wisata/40" target="_blank">Wisata Tanah Bumbu</a>
+      ·
+      <a href="https://mc.tanahbumbukab.go.id/pesona-budaya-mappanre-ritasie-resmi-dibuka-dorong-pariwisata-dan-ekonomi-kreatif-tanah-bumbu/" target="_blank">Portal Berita Tanah Bumbu</a>
+    </p>
+
+  </main>
+
+  <footer>
+    <strong>TANBU EXPLORE</strong>
+    <p>One District, Many Stories.</p>
+    <p>© 2026 TANBU EXPLORE · Tanah Bumbu, Kalimantan Selatan</p>
+  </footer>
+
+</body>
+</html>
