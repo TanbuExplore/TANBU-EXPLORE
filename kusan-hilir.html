@@ -2,482 +2,442 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kusan Hilir | TANBU EXPLORE</title>
-  <meta name="description" content="Jelajahi wisata, budaya, dan pesona Kusan Hilir, Tanah Bumbu.">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kusan Hilir | TANBU EXPLORE</title>
+<meta name="description" content="Jelajahi kebudayaan, ekonomi kreatif, dan pariwisata Kusan Hilir.">
 
-  <style>
-    :root {
-      --green: #087f5b;
-      --dark: #075b49;
-      --blue: #168aad;
-      --light: #eaf8f4;
-      --text: #183b35;
-      --muted: #647b75;
-      --white: #ffffff;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      scroll-behavior: smooth;
-    }
-
-    body {
-      font-family: Arial, sans-serif;
-      color: var(--text);
-      background: #f5fbf9;
-      line-height: 1.6;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    header {
-      background: linear-gradient(120deg, #075b49, #087f8c);
-      color: white;
-      padding: 18px 7%;
-    }
-
-    .nav {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 15px;
-      flex-wrap: wrap;
-    }
-
-    .brand {
-      font-size: 21px;
-      font-weight: 800;
-      letter-spacing: 1px;
-    }
-
-    .brand span {
-      color: #a8f0d5;
-    }
-
-    .back {
-      border: 1px solid #ffffff88;
-      padding: 9px 15px;
-      border-radius: 30px;
-      font-size: 13px;
-      transition: .2s;
-    }
-
-    .back:hover {
-      background: white;
-      color: var(--dark);
-    }
-
-    .hero {
-      padding: 75px 7%;
-      color: white;
-      background:
-        radial-gradient(circle at 85% 20%, #8be2cf66, transparent 28%),
-        linear-gradient(130deg, #075b49, #087f8c 65%, #168aad);
-      position: relative;
-      overflow: hidden;
-    }
-
-    .hero-content {
-      max-width: 700px;
-      position: relative;
-      z-index: 1;
-    }
-
-    .tag {
-      display: inline-block;
-      background: #ffffff25;
-      border: 1px solid #ffffff55;
-      padding: 7px 14px;
-      border-radius: 30px;
-      font-size: 12px;
-      margin-bottom: 20px;
-    }
-
-    .hero h1 {
-      font-size: clamp(38px, 8vw, 65px);
-      line-height: 1.08;
-      margin-bottom: 18px;
-    }
-
-    .hero p {
-      max-width: 550px;
-      color: #e1fff5;
-      font-size: 16px;
-    }
-
-    .hero-button {
-      display: inline-block;
-      margin-top: 25px;
-      background: white;
-      color: var(--dark);
-      padding: 12px 20px;
-      border-radius: 30px;
-      font-weight: bold;
-      font-size: 14px;
-    }
-
-    .hero-button:hover {
-      transform: translateY(-3px);
-    }
-
-    .container {
-      width: min(1100px, 88%);
-      margin: auto;
-    }
-
-    .intro {
-      margin-top: -25px;
-      position: relative;
-      z-index: 2;
-      background: white;
-      padding: 25px;
-      border-radius: 18px;
-      box-shadow: 0 12px 35px #124b3b12;
-    }
-
-    .intro h2 {
-      color: var(--green);
-      margin-bottom: 8px;
-    }
-
-    .section {
-      padding: 65px 0 10px;
-    }
-
-    .section-heading {
-      margin-bottom: 25px;
-    }
-
-    .section-heading small {
-      color: var(--blue);
-      font-weight: bold;
-      text-transform: uppercase;
-      letter-spacing: 2px;
-    }
-
-    .section-heading h2 {
-      font-size: 29px;
-      margin-top: 5px;
-    }
-
-    .section-heading p {
-      color: var(--muted);
-      margin-top: 7px;
-    }
-
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 18px;
-    }
-
-    .card {
-      background: white;
-      border: 1px solid #e1eee9;
-      padding: 23px;
-      border-radius: 17px;
-      box-shadow: 0 7px 25px #164b3b09;
-      transition: .25s;
-    }
-
-    .card:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 12px 28px #164b3b18;
-    }
-
-    .card-icon {
-      width: 48px;
-      height: 48px;
-      display: grid;
-      place-items: center;
-      border-radius: 14px;
-      background: var(--light);
-      font-size: 25px;
-      margin-bottom: 15px;
-    }
-
-    .card h3 {
-      margin-bottom: 8px;
-      color: var(--dark);
-    }
-
-    .card p {
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    .info {
-      margin-top: 20px;
-      padding: 22px;
-      border-radius: 17px;
-      background: linear-gradient(120deg, #e5f8f1, #e5f5fb);
-    }
-
-    .info h3 {
-      color: var(--dark);
-      margin-bottom: 7px;
-    }
-
-    .food-card {
-      background: linear-gradient(120deg, #087f5b, #168aad);
-      color: white;
-      border-radius: 20px;
-      padding: 28px;
-      margin-top: 18px;
-    }
-
-    .food-card p {
-      color: #e6fff7;
-      margin-top: 8px;
-    }
-
-    .gallery-note {
-      background: white;
-      border: 1px dashed #9acfc0;
-      border-radius: 16px;
-      padding: 25px;
-      color: var(--muted);
-      text-align: center;
-    }
-
-    .gallery-note strong {
-      display: block;
-      color: var(--green);
-      margin-bottom: 5px;
-    }
-
-    .source {
-      font-size: 13px;
-      color: var(--muted);
-      margin-top: 20px;
-    }
-
-    .source a {
-      color: var(--blue);
-      text-decoration: underline;
-    }
-
-    footer {
-      margin-top: 70px;
-      padding: 30px 7%;
-      text-align: center;
-      background: #064d40;
-      color: #d9f5eb;
-      font-size: 13px;
-    }
-
-    footer strong {
-      color: white;
-    }
-
-    @media (max-width: 650px) {
-      .hero {
-        padding: 60px 7%;
-      }
-
-      .cards {
-        grid-template-columns: 1fr;
-      }
-
-      .section {
-        padding-top: 48px;
-      }
-
-      .section-heading h2 {
-        font-size: 25px;
-      }
-    }
-  </style>
+<style>
+:root {
+  --green:#087f5b;
+  --dark:#064b40;
+  --blue:#168aad;
+  --mint:#e9f8f1;
+  --text:#183b35;
+  --muted:#657b75;
+}
+* {box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+body {
+  font-family:Arial,sans-serif;
+  background:#f5fbf9;
+  color:var(--text);
+  line-height:1.7;
+}
+a {text-decoration:none;color:inherit}
+header {
+  background:linear-gradient(120deg,#064b40,#087f8c);
+  color:white;padding:17px 7%;
+}
+nav {
+  display:flex;justify-content:space-between;
+  align-items:center;gap:12px;flex-wrap:wrap;
+}
+.logo {font-size:21px;font-weight:800;letter-spacing:1px}
+.logo span {color:#9cf0d1}
+.back {
+  border:1px solid #ffffff88;
+  padding:8px 14px;border-radius:30px;font-size:13px;
+}
+.hero {
+  padding:85px 7%;color:white;
+  background:
+  radial-gradient(circle at 85% 15%,#9be7ce66,transparent 30%),
+  linear-gradient(130deg,#064b40,#087f8c,#168aad);
+}
+.hero small {
+  background:#ffffff25;padding:7px 14px;
+  border-radius:30px;letter-spacing:2px;
+}
+.hero h1 {
+  font-size:clamp(42px,9vw,68px);
+  line-height:1.1;margin:22px 0 12px;
+}
+.hero p {max-width:600px;color:#e2fff5}
+.hero a {
+  display:inline-block;background:white;color:var(--dark);
+  padding:12px 20px;border-radius:30px;
+  font-weight:bold;margin-top:25px;
+}
+.container {width:min(1050px,88%);margin:auto}
+.intro {
+  position:relative;margin-top:-28px;
+  background:white;padding:26px;border-radius:20px;
+  box-shadow:0 12px 35px #124b3b12;
+}
+.intro h2 {color:var(--green);margin-bottom:8px}
+.section {padding:65px 0 0}
+.heading {margin-bottom:25px}
+.heading small {
+  color:var(--blue);font-weight:bold;
+  letter-spacing:2px;text-transform:uppercase;
+}
+.heading h2 {font-size:30px;margin-top:5px}
+.heading p {color:var(--muted)}
+.item {
+  background:white;border:1px solid #e1eee9;
+  border-radius:19px;overflow:hidden;
+  margin-bottom:22px;
+  box-shadow:0 8px 25px #164b3b0b;
+}
+.item img {
+  width:100%;height:260px;object-fit:cover;
+  display:block;background:#dcefe8;
+}
+.caption {
+  padding:7px 17px;background:#f0f8f5;
+  color:#607b72;font-size:12px;
+}
+.content {padding:22px}
+.content h3 {color:var(--dark);font-size:22px;margin-bottom:8px}
+.content p {color:#526c64;font-size:15px}
+.details {
+  margin-top:15px;padding:15px;
+  border-radius:13px;background:#eef8f4;
+}
+.details strong {color:var(--green)}
+.details ul {padding-left:20px;color:#526c64;font-size:14px}
+.note {
+  background:linear-gradient(120deg,#e3f7ef,#e5f4fc);
+  padding:20px;border-radius:16px;margin:18px 0;
+}
+.note h3 {color:var(--dark);margin-bottom:5px}
+.section-label {
+  display:inline-block;background:#e5f7ef;
+  color:#087f5b;padding:5px 12px;
+  border-radius:30px;font-size:12px;
+  font-weight:bold;margin-bottom:10px;
+}
+.sources {
+  margin-top:50px;padding:22px;
+  background:white;border-radius:17px;
+}
+.sources h3 {color:var(--dark);margin-bottom:10px}
+.sources ul {padding-left:20px;font-size:13px;color:var(--muted)}
+.sources a {color:var(--blue);text-decoration:underline}
+footer {
+  margin-top:65px;background:#064b40;
+  color:#d9f5eb;text-align:center;padding:30px 7%;
+  font-size:13px;
+}
+footer strong {color:white}
+@media(max-width:650px) {
+  .hero {padding:65px 7%}
+  .section {padding-top:48px}
+  .heading h2 {font-size:25px}
+  .item img {height:215px}
+}
+</style>
 </head>
 
 <body>
 
-  <header>
-    <nav class="nav">
-      <a class="brand" href="index.html">TANBU <span>EXPLORE.</span></a>
-      <a class="back" href="index.html">← Kembali ke Beranda</a>
-    </nav>
-  </header>
+<header>
+<nav>
+  <a class="logo" href="index.html">TANBU <span>EXPLORE.</span></a>
+  <a class="back" href="index.html">← Beranda</a>
+</nav>
+</header>
 
-  <section class="hero">
-    <div class="hero-content">
-      <span class="tag">JELAJAHI TANAH BUMBU</span>
-      <h1>Kusan Hilir</h1>
-      <p>
-        Menyusuri pesona pesisir Pagatan, mengenal tradisi,
-        dan menemukan cerita budaya yang hidup di Tanah Bumbu.
-      </p>
-      <a href="#jelajahi" class="hero-button">Mulai Menjelajah ↓</a>
+<section class="hero">
+  <small>ONE DISTRICT, MANY STORIES</small>
+  <h1>Kusan Hilir</h1>
+  <p>
+    Mengenal warisan budaya, kreativitas masyarakat,
+    dan keindahan pesisir Pagatan di Kabupaten Tanah Bumbu.
+  </p>
+  <a href="#kebudayaan">Jelajahi Kusan Hilir ↓</a>
+</section>
+
+<main class="container">
+
+<section class="intro">
+  <h2>Selamat Datang di Kusan Hilir</h2>
+  <p>
+    Kusan Hilir merupakan salah satu kecamatan di Kabupaten
+    Tanah Bumbu, Kalimantan Selatan. Pagatan menjadi kawasan
+    yang dikenal melalui sejarah masyarakat Bugis, tradisi
+    maritim, kerajinan Tenun Pagatan, serta potensi wisata pesisir.
+  </p>
+</section>
+
+<!-- KEBUDAYAAN -->
+<section class="section" id="kebudayaan">
+  <div class="heading">
+    <small>01 · Cultural Heritage</small>
+    <h2>Kebudayaan</h2>
+    <p>Mengenal tradisi dan warisan budaya masyarakat Kusan Hilir.</p>
+  </div>
+
+  <span class="section-label">TRADISI</span>
+
+  <article class="item">
+    <img
+      src="https://assets.pikiran-rakyat.com/crop/0x0%3A0x0/1200x675/photo/2026/04/28/3710990606.jpg"
+      alt="Prosesi Mappanre Ri Tasi'e di Pagatan"
+      loading="lazy">
+    <div class="caption">
+      Dokumentasi prosesi Mappanre Ri Tasi'e · Foto: Pikiran Rakyat Kalsel
     </div>
-  </section>
-
-  <main class="container">
-
-    <section class="intro">
-      <h2>Selamat Datang di Kusan Hilir!</h2>
+    <div class="content">
+      <h3>Mappanre Ri Tasi'e</h3>
       <p>
-        Kusan Hilir merupakan salah satu kecamatan di Kabupaten
-        Tanah Bumbu, Kalimantan Selatan. Kawasan Pagatan dikenal
-        dengan kehidupan pesisir, warisan budaya, dan tradisi
-        masyarakat yang dekat dengan laut.
+        Mappanre Ri Tasi'e merupakan tradisi masyarakat Bugis
+        Pagatan yang berkaitan dengan ungkapan rasa syukur
+        masyarakat pesisir atas hasil laut. Tradisi ini menjadi
+        salah satu identitas budaya yang dikenal luas dari
+        Kecamatan Kusan Hilir.
       </p>
-    </section>
-
-    <section class="section" id="jelajahi">
-      <div class="section-heading">
-        <small>Discover the beauty</small>
-        <h2>Jelajahi Kusan Hilir</h2>
-        <p>Temukan beberapa daya tarik yang bisa kamu kenali.</p>
+      <div class="details">
+        <strong>Makna dan nilai budaya</strong>
+        <ul>
+          <li>Ungkapan rasa syukur atas hasil laut.</li>
+          <li>Menunjukkan hubungan masyarakat dengan alam dan laut.</li>
+          <li>Menjadi sarana kebersamaan masyarakat pesisir.</li>
+          <li>Menjaga keberlanjutan warisan tradisi Bugis Pagatan.</li>
+        </ul>
       </div>
-
-      <div class="cards">
-        <article class="card">
-          <div class="card-icon">🏖️</div>
-          <h3>Pantai Pagatan</h3>
-          <p>
-            Kawasan pesisir yang menjadi salah satu ikon Pagatan.
-            Pengunjung dapat menikmati suasana pantai dan
-            pemandangan senja.
-          </p>
-        </article>
-
-        <article class="card">
-          <div class="card-icon">🌊</div>
-          <h3>Pantai Rindu Alam</h3>
-          <p>
-            Salah satu destinasi pantai yang tercatat dalam
-            daftar objek wisata Kecamatan Kusan Hilir.
-          </p>
-        </article>
-
-        <article class="card">
-          <div class="card-icon">🏛️</div>
-          <h3>Makam Raja-Raja Pagatan</h3>
-          <p>
-            Situs sejarah yang menyimpan jejak kerajaan pesisir
-            dan sejarah masyarakat Pagatan.
-          </p>
-        </article>
-
-        <article class="card">
-          <div class="card-icon">🧭</div>
-          <h3>Wisata Sejarah</h3>
-          <p>
-            Kusan Hilir juga memiliki sejumlah situs sejarah
-            dan religi yang menarik untuk dikenali lebih jauh.
-          </p>
-        </article>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="section-heading">
-        <small>Culture & tradition</small>
-        <h2>Budaya dan Tradisi</h2>
-        <p>Warisan budaya yang menjadi bagian dari identitas pesisir.</p>
-      </div>
-
-      <div class="card">
-        <div class="card-icon">🎉</div>
-        <h3>Mappanre Ri Tasi'e</h3>
+      <div class="details">
+        <strong>Rangkaian kegiatan</strong>
         <p>
-          Tradisi masyarakat Bugis Pagatan sebagai ungkapan
-          rasa syukur atas hasil laut. Tradisi ini menjadi
-          bagian penting dari kegiatan budaya di kawasan
-          Pantai Pagatan.
+          Perayaan dapat mencakup pesta pantai, pertunjukan seni,
+          kegiatan masyarakat, expo UMKM, serta prosesi adat
+          yang melibatkan lembaga adat dan masyarakat nelayan.
         </p>
       </div>
+    </div>
+  </article>
+</section>
 
-      <div class="info">
-        <h3>✨ Tahukah Kamu?</h3>
+<!-- EKONOMI KREATIF -->
+<section class="section" id="ekonomi">
+  <div class="heading">
+    <small>02 · Creative Economy</small>
+    <h2>Ekonomi Kreatif</h2>
+    <p>Kerajinan dan kreativitas yang memiliki nilai budaya serta ekonomi.</p>
+  </div>
+
+  <span class="section-label">TENUN</span>
+
+  <article class="item">
+    <img
+      src="https://cdn.antaranews.com/cache/1200x800/2023/01/28/WhatsApp-Image-2023-01-28-at-21.05.20.jpeg"
+      alt="Proses pembuatan kain Tenun Pagatan"
+      loading="lazy">
+    <div class="caption">
+      Proses menenun kain Pagatan · Foto: ANTARA
+    </div>
+    <div class="content">
+      <h3>Tenun Pagatan</h3>
+      <p>
+        Tenun Pagatan merupakan kerajinan kain tradisional
+        yang berkembang dalam kehidupan masyarakat Bugis Pagatan.
+        Keterampilan menenun diwariskan antargenerasi dan
+        menjadi bagian dari identitas budaya daerah.
+      </p>
+      <div class="details">
+        <strong>Sejarah dan perkembangan</strong>
         <p>
-          Mappanre Ri Tasi'e juga dikenal melalui rangkaian
-          pesta pantai yang menghadirkan kegiatan seni budaya
-          dan aktivitas masyarakat.
+          Tradisi menenun di Pagatan berkaitan dengan sejarah
+          kedatangan masyarakat Bugis. Dalam perkembangannya,
+          motif tenun mengalami perpaduan unsur budaya Bugis
+          dan Banjar.
         </p>
       </div>
-    </section>
-
-    <section class="section">
-      <div class="section-heading">
-        <small>Local taste</small>
-        <h2>Rasa Khas Pesisir</h2>
-        <p>Kenali kekayaan kuliner yang lekat dengan kehidupan laut.</p>
+      <div class="details">
+        <strong>Proses pembuatan</strong>
+        <ul>
+          <li>Menyiapkan benang sebagai bahan dasar.</li>
+          <li>Menyusun benang sesuai pola yang direncanakan.</li>
+          <li>Melakukan proses penenunan menggunakan alat tenun.</li>
+          <li>Menyelesaikan kain hingga siap digunakan atau dipasarkan.</li>
+        </ul>
       </div>
-
-      <div class="food-card">
-        <h3>🐟 Pentol Ikan Pagatan</h3>
+      <div class="details">
+        <strong>Nilai ekonomi</strong>
         <p>
-          Salah satu kuliner berbahan ikan yang dikenal di kawasan
-          Pagatan. Kamu dapat menjumpainya sebagai bagian dari
-          pengalaman kuliner pesisir.
+          Tenun Pagatan bukan hanya warisan budaya, tetapi juga
+          menjadi produk kerajinan yang memiliki nilai jual
+          dan membuka peluang penghasilan bagi para perajin.
         </p>
       </div>
-    </section>
+    </div>
+  </article>
 
-    <section class="section">
-      <div class="section-heading">
-        <small>Local creativity</small>
-        <h2>Kerajinan dan Produk Lokal</h2>
-        <p>Produk lokal ikut membawa cerita dan identitas daerah.</p>
+  <span class="section-label">SASIRANGAN</span>
+
+  <article class="item">
+    <img
+      src="https://image.idntimes.com/post/20170817/tenun-pagatan-efca7ebebdd41bd91c2c824fc8721c69.jpg"
+      alt="Contoh kain tradisional Tenun Pagatan"
+      loading="lazy">
+    <div class="caption">
+      Contoh kain Tenun Pagatan, bukan kain Sasirangan.
+    </div>
+    <div class="content">
+      <h3>Sasirangan</h3>
+      <p>
+        Sasirangan merupakan kain tradisional Kalimantan Selatan
+        yang dikenal melalui teknik pembuatan motif menggunakan
+        proses jelujur, pengikatan, dan pewarnaan kain.
+      </p>
+      <div class="details">
+        <strong>Catatan wilayah</strong>
+        <p>
+          Sasirangan diperkenalkan di sini sebagai bagian dari
+          kekayaan ekonomi kreatif Kalimantan Selatan. Data mengenai
+          perajin dan sentra produksi Sasirangan di Kusan Hilir
+          masih perlu diverifikasi. Karena itu, kain ini tidak
+          diklaim sebagai kerajinan asli Kusan Hilir.
+        </p>
       </div>
+    </div>
+  </article>
+</section>
 
-      <div class="cards">
-        <article class="card">
-          <div class="card-icon">🧵</div>
-          <h3>Tenun Pagatan</h3>
-          <p>
-            Kerajinan tenun yang dikenal sebagai salah satu
-            produk budaya dan cendera mata dari kawasan Pagatan.
-          </p>
-        </article>
+<!-- PARIWISATA -->
+<section class="section" id="pariwisata">
+  <div class="heading">
+    <small>03 · Tourism Destination</small>
+    <h2>Pariwisata</h2>
+    <p>Menjelajahi pesona alam, sejarah, dan destinasi Kusan Hilir.</p>
+  </div>
 
-        <article class="card">
-          <div class="card-icon">🛍️</div>
-          <h3>Produk UMKM</h3>
-          <p>
-            Beragam produk lokal dan olahan hasil laut menjadi
-            bagian dari potensi ekonomi masyarakat setempat.
-          </p>
-        </article>
+  <span class="section-label">TEMPAT WISATA</span>
+
+  <article class="item">
+    <img
+      src="https://mc.tanahbumbukab.go.id/wp-content/uploads/2024/10/WhatsApp-Image-2024-10-19-at-19.53.58.jpeg"
+      alt="Suasana pesisir Pantai Pagatan"
+      loading="lazy">
+    <div class="caption">
+      Suasana Pantai Pagatan · Foto: Media Center Tanah Bumbu
+    </div>
+    <div class="content">
+      <h3>Pantai Pagatan</h3>
+      <p>
+        Pantai Pagatan merupakan salah satu kawasan pesisir
+        yang dikenal di Tanah Bumbu. Selain menjadi tempat
+        masyarakat menikmati suasana laut, kawasan ini juga
+        menjadi lokasi penyelenggaraan tradisi Mappanre Ri Tasi'e.
+      </p>
+      <div class="details">
+        <strong>Daya tarik</strong>
+        <ul>
+          <li>Pemandangan laut dan suasana pesisir.</li>
+          <li>Aktivitas masyarakat nelayan.</li>
+          <li>Lokasi kegiatan budaya dan pesta pantai.</li>
+          <li>Suasana matahari terbenam.</li>
+        </ul>
       </div>
-    </section>
-
-    <section class="section">
-      <div class="section-heading">
-        <small>Photo stories</small>
-        <h2>Galeri Kusan Hilir</h2>
-        <p>Dokumentasi visual keindahan dan aktivitas masyarakat.</p>
+      <div class="details">
+        <strong>Lokasi</strong>
+        <p>Pagatan, Kecamatan Kusan Hilir, Kabupaten Tanah Bumbu.</p>
       </div>
+    </div>
+  </article>
 
-      <div class="gallery-note">
-        <strong>📸 Galeri Segera Hadir</strong>
-        Foto-foto Pantai Pagatan, tradisi, dan kehidupan
-        masyarakat akan ditambahkan pada tahap berikutnya.
+  <article class="item">
+    <img
+      src="https://prodigwis.web.id/wisataalam/pantaipagatan/foto1.jpg"
+      alt="Kawasan promenade Pantai Pagatan"
+      loading="lazy">
+    <div class="caption">
+      Kawasan wisata pesisir Pagatan · Foto: Prodigwis Tanah Bumbu
+    </div>
+    <div class="content">
+      <h3>Pantai Rindu Alam</h3>
+      <p>
+        Pantai Rindu Alam berada di Desa Betung, Kecamatan
+        Kusan Hilir. Destinasi ini dikenal sebagai kawasan
+        wisata keluarga dengan suasana pesisir dan fasilitas
+        untuk pengunjung.
+      </p>
+      <div class="details">
+        <strong>Daya tarik</strong>
+        <ul>
+          <li>Suasana pantai untuk rekreasi keluarga.</li>
+          <li>Area gazebo dan tempat bersantai.</li>
+          <li>Fasilitas rekreasi yang tercatat pada sumber wisata daerah.</li>
+        </ul>
       </div>
-    </section>
+      <div class="details">
+        <strong>Lokasi</strong>
+        <p>Desa Betung, Kecamatan Kusan Hilir.</p>
+      </div>
+      <p style="font-size:12px;margin-top:12px">
+        Catatan: foto di atas merupakan foto kawasan Pantai Pagatan,
+        bukan foto khusus Pantai Rindu Alam. Foto destinasi ini
+        perlu diganti dengan dokumentasi yang sesuai.
+      </p>
+    </div>
+  </article>
 
-    <p class="source">
-      Referensi informasi:
-      <a href="https://ksatria.tanahbumbukab.go.id/wisata/40" target="_blank">Wisata Tanah Bumbu</a>
-      ·
-      <a href="https://mc.tanahbumbukab.go.id/pesona-budaya-mappanre-ritasie-resmi-dibuka-dorong-pariwisata-dan-ekonomi-kreatif-tanah-bumbu/" target="_blank">Portal Berita Tanah Bumbu</a>
-    </p>
+  <article class="item">
+    <div class="content">
+      <h3>Benteng 7 Februari Pagatan</h3>
+      <p>
+        Benteng 7 Februari merupakan salah satu situs sejarah
+        yang tercatat dalam daftar objek wisata Kecamatan
+        Kusan Hilir. Tempat ini menjadi bagian dari jejak
+        sejarah Pagatan yang patut dikenali dan dilestarikan.
+      </p>
+      <div class="details">
+        <strong>Nilai sejarah</strong>
+        <p>
+          Situs ini menjadi bagian dari identitas sejarah
+          masyarakat Pagatan. Informasi kronologi, peninggalan,
+          dan dokumentasi lokasi akan dilengkapi melalui
+          sumber sejarah dan arsip daerah.
+        </p>
+      </div>
+      <p style="font-size:12px;margin-top:12px">
+        Foto khusus Benteng 7 Februari akan ditambahkan setelah
+        dokumentasinya diverifikasi.
+      </p>
+    </div>
+  </article>
 
-  </main>
+  <article class="item">
+    <div class="content">
+      <h3>Makam Raja-Raja Pagatan</h3>
+      <p>
+        Situs makam raja-raja Pagatan merupakan salah satu
+        tujuan wisata sejarah yang tercatat dalam publikasi
+        statistik Kecamatan Kusan Hilir. Situs ini berkaitan
+        dengan sejarah pemerintahan dan perkembangan masyarakat
+        Pagatan pada masa lampau.
+      </p>
+      <div class="details">
+        <strong>Nilai edukasi</strong>
+        <p>
+          Mengenal situs ini dapat membantu pengunjung memahami
+          sejarah lokal dan warisan masa kerajaan di Pagatan.
+        </p>
+      </div>
+    </div>
+  </article>
+</section>
 
-  <footer>
-    <strong>TANBU EXPLORE</strong>
-    <p>One District, Many Stories.</p>
-    <p>© 2026 TANBU EXPLORE · Tanah Bumbu, Kalimantan Selatan</p>
-  </footer>
+<section class="sources">
+  <h3>📚 Referensi dan Sumber Informasi</h3>
+  <ul>
+    <li><a href="https://ksatria.tanahbumbukab.go.id/wisata/40" target="_blank">Wisata Tanah Bumbu – Mappanre Ri Tasi'e</a></li>
+    <li><a href="https://mc.tanahbumbukab.go.id/amp/puncak-pesona-budaya-mappanre-ri-tasie-prosesi-adat-berlangsung-meriah/" target="_blank">Media Center Tanah Bumbu – Prosesi adat 2025</a></li>
+    <li><a href="https://dkpp.tanahbumbukab.go.id/bupati-andi-rudi-latif-dorong-peningkatan-produksi-tenun-pagatan/" target="_blank">Pemkab Tanah Bumbu – Pengembangan Tenun Pagatan</a></li>
+    <li><a href="https://pustaka-bpnbkalbar.org/pustaka/wastra-tenun-kalimantan-selatan" target="_blank">Wastra Tenun Kalimantan Selatan</a></li>
+    <li><a href="https://digilib.ulm.ac.id/archive/digital/detailed.php?code=13587" target="_blank">Penelitian Universitas Lambung Mangkurat – Tenun Pagatan</a></li>
+    <li><a href="https://tanahbumbukab.bps.go.id" target="_blank">Badan Pusat Statistik Kabupaten Tanah Bumbu</a></li>
+    <li><a href="https://prodigwis.web.id/wisataalam/pantaipagatan/" target="_blank">Prodigwis – Pantai Pagatan</a></li>
+  </ul>
+</section>
+
+</main>
+
+<footer>
+  <strong>TANBU EXPLORE</strong>
+  <p>One District, Many Stories.</p>
+  <p>© 2026 TANBU EXPLORE · Tanah Bumbu, Kalimantan Selatan</p>
+</footer>
 
 </body>
 </html>
