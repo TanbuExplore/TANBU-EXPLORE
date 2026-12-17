@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Satui | TANBU EXPLORE</title>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+ font-family:Arial,sans-serif;
+ background:linear-gradient(135deg,#e8fff2,#eaf5ff);
+ color:#183d3b;
+}
+header{
+ background:linear-gradient(120deg,#087f5b,#087db5);
+ color:white;padding:25px 20px 45px;
+ border-radius:0 0 30px 30px;
+}
+nav,.hero,.container{max-width:1050px;margin:auto}
+nav a{color:white;text-decoration:none;font-weight:bold}
+.hero{padding-top:40px}
+.hero small{letter-spacing:2px;font-weight:bold}
+.hero h1{font-size:40px;margin:15px 0}
+.hero p{line-height:1.8;max-width:700px}
+.hero .subtitle{font-size:14px;opacity:.9}
+.container{padding:25px 18px}
+.intro,.history,.card,.source-box{
+ background:white;border-radius:20px;
+ box-shadow:0 5px 20px #164b4b12;
+}
+.intro,.history{
+ padding:24px;margin-bottom:25px;line-height:1.8
+}
+.history{background:linear-gradient(120deg,#e0f8ed,#e1f2ff)}
+.history h2,.intro h2{margin-bottom:10px;color:#087f69}
+.section-title{font-size:27px;margin:38px 0 18px}
+.grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(245px,1fr));
+ gap:20px;
+}
+.card{overflow:hidden;transition:.25s}
+.card:hover{transform:translateY(-5px)}
+.card img{
+ width:100%;height:190px;object-fit:cover;display:block;
+}
+.content{padding:20px}
+.tag{
+ display:inline-block;background:#e2f7ed;color:#087f5b;
+ padding:6px 11px;border-radius:20px;
+ font-size:11px;font-weight:bold;margin-bottom:12px;
+}
+.content h3{color:#087f69;margin-bottom:10px;font-size:20px}
+.content p{color:#526b69;font-size:14px;line-height:1.8}
+.note{
+ margin-top:12px;padding:11px;background:#eff8ff;
+ border-left:3px solid #1686b4;border-radius:8px;
+ font-size:12px;line-height:1.6;color:#315c70;
+}
+.photo-credit{
+ display:block;font-size:10px;color:#71817e;
+ padding:0 20px 15px;
+}
+.source-box{padding:24px;margin-top:40px;line-height:1.9}
+.source-box h2{color:#087f69;margin-bottom:12px}
+.source-box a{color:#087ca4;text-decoration:none}
+.source-box a:hover{text-decoration:underline}
+footer{
+ margin-top:50px;padding:30px 20px;text-align:center;
+ color:white;background:linear-gradient(120deg,#087f5b,#087db5);
+ line-height:1.9;
+}
+.back-top{
+ display:inline-block;margin-top:18px;
+ padding:10px 18px;border-radius:20px;
+ background:#ffffff25;color:white;text-decoration:none;
+}
+@media(max-width:600px){
+ .hero h1{font-size:32px}
+ .section-title{font-size:23px}
+ .card img{height:180px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <nav>
+  <a href="index.html">← Kembali ke TANBU EXPLORE</a>
+ </nav>
+ <div class="hero">
+  <small>ONE DISTRICT, MANY STORIES</small>
+  <h1>Satui</h1>
+  <p class="subtitle">Kabupaten Tanah Bumbu · Kalimantan Selatan</p>
+  <p>
+   Mengenal sejarah panjang Satui, kreativitas masyarakat,
+   serta pesona alam yang tersembunyi di wilayahnya.
+  </p>
+ </div>
+</header>
+
+<main class="container">
+
+ <section class="intro">
+  <h2>Selamat Datang di Satui</h2>
+  <p>
+   Satui merupakan salah satu kecamatan di Kabupaten Tanah
+   Bumbu yang memiliki perjalanan sejarah panjang.
+   Wilayah ini menyimpan potensi alam berupa pantai dan
+   air terjun, serta kehidupan masyarakat yang terus
+   mengembangkan budaya dan kreativitas lokal.
+  </p>
+ </section>
+
+ <section class="history">
+  <h2>📜 Sejarah Kecamatan</h2>
+  <p>
+   Satui dikenal sebagai salah satu wilayah bersejarah
+   di kawasan Tanah Bumbu. Panjangnya perjalanan sejarah
+   Satui tercermin dalam peringatan Hari Jadi Kecamatan
+   Satui ke-362 yang diselenggarakan pada tahun 2025.
+   Peringatan tersebut menjadi momentum untuk mengenang
+   perjalanan daerah, memperkuat persatuan, dan menjaga
+   identitas masyarakat.
+  </p>
+  <div class="note">
+   Catatan: angka 362 merupakan usia yang diperingati
+   dalam kegiatan Hari Jadi Satui tahun 2025, bukan
+   tanggal resmi pembentukan kecamatan.
+  </div>
+ </section>
+
+ <h2 class="section-title">🏛️ Kebudayaan</h2>
+
+ <div class="grid">
+
+  <article class="card">
+   <img
+    src="https://mc.tanahbumbukab.go.id/wp-content/uploads/2025/09/IMG_20250831_0001.jpg"
+    alt="Kegiatan peringatan Hari Jadi Satui"
+    loading="lazy">
+   <div class="content">
+    <span class="tag">TRADISI DAN SEJARAH</span>
+    <h3>Hari Jadi Satui</h3>
+    <p>
+     Peringatan Hari Jadi Satui menjadi momen untuk
+     mengenang perjalanan sejarah kecamatan sekaligus
+     mempererat kebersamaan masyarakat. Pada tahun 2025,
+     peringatan Hari Jadi Satui ke-362 dirangkai dengan
+     kegiatan Haul K.H. Idham Chalid dan Karnaval Budaya.
+    </p>
+    <div class="note">
+     Kegiatan ini menjadi ruang untuk menjaga identitas
+     daerah, mengenang sejarah, dan memperkuat persaudaraan.
+    </div>
+   </div>
+   <span class="photo-credit">Foto: Dokumentasi kegiatan perlu diverifikasi</span>
+  </article>
+
+  <article class="card">
+   <img
+    src="https://mc.tanahbumbukab.go.id/wp-content/uploads/2025/09/IMG_20250831_0002.jpg"
+    alt="Kegiatan budaya masyarakat"
+    loading="lazy">
+   <div class="content">
+    <span class="tag">KEGIATAN BUDAYA</span>
+    <h3>Haul dan Karnaval Budaya</h3>
+    <p>
+     Rangkaian peringatan Hari Jadi Satui pada 31 Agustus
+     2025 juga menghadirkan Haul K.H. Idham Chalid.
+     Kegiatan tersebut dilengkapi Karnaval Budaya yang
+     menampilkan beragam seni, tarian, busana tradisional,
+     dan kreasi masyarakat.
+    </p>
+    <div class="note">
+     Karnaval menjadi ruang ekspresi keberagaman budaya
+     sekaligus memperkuat persatuan masyarakat.
+    </div>
+   </div>
+   <span class="photo-credit">Foto: Dokumentasi kegiatan perlu diverifikasi</span>
+  </article>
+
+ </div>
+
+ <h2 class="section-title">🧵 Ekonomi Kreatif</h2>
+
+ <div class="grid">
+
+  <article class="card">
+   <img
+    src="https://mediacenter.banjarbarukota.go.id/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-26-at-16.46.12-1024x682.jpeg"
+    alt="Pelatihan kain Sasirangan di Desa Sumber Makmur"
+    loading="lazy">
+   <div class="content">
+    <span class="tag">KERAJINAN KAIN</span>
+    <h3>Sasirangan</h3>
+    <p>
+     Sasirangan merupakan kain tradisional Kalimantan
+     Selatan yang dibuat melalui teknik menjelujur kain
+     dan proses pewarnaan. Di Desa Sumber Makmur,
+     Kecamatan Satui, masyarakat mengikuti pelatihan
+     pembuatan Sasirangan pada 14–19 Juni 2026.
+    </p>
+    <div class="note">
+     Pelatihan diikuti 30 peserta dan mencakup pengenalan
+     nilai budaya, pembuatan motif, pewarnaan, serta
+     pengembangan usaha kreatif.
+    </div>
+   </div>
+   <span class="photo-credit">Foto: Media Center Banjarbaru / RRI</span>
+  </article>
+
+  <article class="card">
+   <img
+    src="https://image.idntimes.com/post/20170817/tenun-pagatan-efca7ebebdd41bd91c2c824fc8721c69.jpg"
+    alt="Kain Tenun Pagatan"
+    loading="lazy">
+   <div class="content">
+    <span class="tag">WASTRA TANAH BUMBU</span>
+    <h3>Tenun</h3>
+    <p>
+     Tenun Pagatan merupakan salah satu warisan
+     kerajinan tekstil tradisional Tanah Bumbu.
+     Kain ini dibuat menggunakan teknik tenun
+     tradisional dengan beragam motif dan karakter
+     yang memiliki nilai budaya.
+    </p>
+    <div class="note">
+     Catatan: Tenun Pagatan dikenal berasal dari
+     kawasan Pagatan, Kusan Hilir. Belum ditemukan
+     bukti sentra pengrajin Tenun Pagatan di Satui.
+     Informasi ini ditampilkan sebagai pengenalan
+     wastra tingkat kabupaten.
+    </div>
+   </div>
+   <span class="photo-credit">Foto: IDN Times</span>
+  </article>
+
+ </div>
+
+ <h2 class="section-title">🏝️ Pariwisata</h2>
+
+ <div class="grid">
+
+  <article class="card">
+   <img
+    src="https://kalsel-expo.tanahbumbukab.go.id/assets/generated/assets/wisata/photos/pantai-batu-buaya-1600w.webp"
+    alt="Pantai Batu Buaya di Sungai Cuka"
+    loading="lazy">
+   <div class="content">
+    <span class="tag">WISATA BAHARI</span>
+    <h3>Pantai Batu Buaya</h3>
+    <p>
+     Pantai Batu Buaya atau Pantai Sungai Cuka berada
+     di Desa Sungai Cuka, Kecamatan Satui. Salah satu
+     daya tariknya adalah gugusan karang panjang yang
+     terlihat ketika air laut surut. Pantai ini juga
+     menawarkan suasana pesisir yang menarik untuk
+     dinikmati pengunjung.
+    </p>
+    <div class="note">
+     Lokasi: Desa Sungai Cuka, Kecamatan Satui.
+     Gugusan karang paling terlihat ketika air laut surut.
+    </div>
+   </div>
+   <span class="photo-credit">Foto: Portal KALSEL EXPO Kabupaten Tanah Bumbu</span>
+  </article>
+
+  <article class="card">
+   <img
+    src="https://prodigwis.web.id/wisataalam/batislangupan/batislangupan1.jpg"
+    alt="Air Terjun Batis Langgupan"
+    loading="lazy">
+   <div class="content">
+    <span class="tag">WISATA ALAM</span>
+    <h3>Air Terjun Batis Langgupan</h3>
+    <p>
+     Air Terjun Batis Langgupan merupakan destinasi
+     alam yang berada di Desa Sejahtera Mulia,
+     Kecamatan Satui. Air terjun ini memiliki
+     ketinggian sekitar 40 meter dan berada di
+     kawasan hutan yang masih alami.
+    </p>
+    <div class="note">
+     Daya tarik: panorama air terjun dan suasana
+     alam hutan Satui. Informasi akses terbaru perlu
+     diperiksa sebelum kunjungan.
+    </div>
+   </div>
+   <span class="photo-credit">Foto: Prodigwis Tanah Bumbu</span>
+  </article>
+
+  <article class="card">
+   <img
+    src="https://prodigwis.web.id/wisataalam/gemuruhasikan/gemuruhasikan5.jpg"
+    alt="Air Terjun Gemuruh Asikan"
+    loading="lazy">
+   <div class="content">
+    <span class="tag">WISATA ALAM</span>
+    <h3>Air Terjun Gemuruh Asikan</h3>
+    <p>
+     Air Terjun Gemuruh Asikan terletak di kawasan
+     Jombang, Kecamatan Satui. Destinasi ini dikenal
+     dengan suasana hutan yang asri dan aliran air
+     yang dilaporkan tetap stabil bahkan pada musim
+     kemarau.
+    </p>
+    <div class="note">
+     Daya tarik: suasana alami, kawasan hutan,
+     dan panorama air terjun.
+    </div>
+   </div>
+   <span class="photo-credit">Foto: Prodigwis Tanah Bumbu</span>
+  </article>
+
+ </div>
+
+ <section class="source-box">
+  <h2>📚 Sumber Informasi</h2>
+
+  <p><strong>Sejarah dan Kebudayaan:</strong></p>
+  <p>
+   <a href="https://mc.tanahbumbukab.go.id/amp/haul-k-h-idham-chalid-dan-hari-jadi-kecamatan-satui-ke-362/" target="_blank">
+    Portal Berita Tanah Bumbu — Hari Jadi Satui ke-362
+   </a>
+  </p>
+
+  <p><strong>Ekonomi Kreatif:</strong></p>
+  <p>
+   <a href="https://rri.co.id/banjarmasin/info-pemda/2523575/dekranasda-banjarbaru-berkolaborasi-dalam-pelatihan-ekonomi-kreatif-di-satui" target="_blank">
+    RRI — Pelatihan Ekonomi Kreatif di Satui
+   </a>
+  </p>
+
+  <p><strong>Pariwisata:</strong></p>
+  <p>
+   <a href="https://kalsel-expo.tanahbumbukab.go.id/wisata/pantai-sungai-cuka" target="_blank">
+    Portal KALSEL EXPO — Pantai Batu Buaya
+   </a>
+  </p>
+  <p>
+   <a href="https://ksatria.tanahbumbukab.go.id/wisata/17" target="_blank">
+    Aksi Ksatria — Air Terjun Batis Langgupan
+   </a>
+  </p>
+  <p>
+   <a href="https://ksatria.tanahbumbukab.go.id/wisata/27" target="_blank">
+    Aksi Ksatria — Air Terjun Gemuruh Asikan
+   </a>
+  </p>
+
+  <p><strong>Tenun Pagatan:</strong></p>
+  <p>
+   <a href="https://prodigwis.web.id/cinderamata/tenunpagatan/Tenun_Pagatane.jpg" target="_blank">
+    Dokumentasi Tenun Pagatan — Prodigwis
+   </a>
+  </p>
+ </section>
+
+</main>
+
+<footer>
+ <h2>TANBU EXPLORE</h2>
+ <p>One District, Many Stories.</p>
+ <p>Menjelajahi budaya, kreativitas, dan pesona Tanah Bumbu.</p>
+ <a class="back-top" href="index.html">Kembali ke Peta Kecamatan</a>
+</footer>
+
+</body>
+</html>
