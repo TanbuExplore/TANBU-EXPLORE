@@ -387,6 +387,53 @@ p, a, li, label {
   text-shadow: 0 2px 4px rgba(0,0,0,0.6);
 }
 
+.creative-section {
+  text-align: center;
+  padding: 35px 18px;
+  margin: 20px auto;
+}
+
+.creative-section h2 {
+  font-size: 23px;
+  font-weight: 800;
+  color: white;
+  text-shadow: 0 2px 6px #000;
+}
+
+.creative-section p {
+  font-size: 15px;
+  font-weight: 600;
+  color: white;
+  line-height: 1.6;
+  text-shadow: 0 2px 5px #000;
+}
+
+.creative-button {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 14px 24px;
+  background: #078b50;
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 800;
+  border: 2px solid #b9ff8a;
+  border-radius: 35px;
+  box-shadow: 0 4px 12px #0004;
+}
+
+.discover-section {
+  text-align: center;
+  padding: 25px 15px 40px;
+}
+
+.discover-section .heading-panel {
+  font-size: 23px;
+  font-weight: 800;
+  color: white;
+  text-shadow: 0 2px 6px #000;
+}
+
 </style>
 </head>
 
@@ -507,11 +554,24 @@ p, a, li, label {
 
   </div>
 
+
+  <div class="creative-section">
+    <h2>Ekonomi Kreatif Tanah Bumbu</h2>
+    <p>Kenali potensi produk lokal, UMKM, dan kreativitas masyarakat dari 12 kecamatan.</p>
+
+    <a href="ekonomi-kreatif.html" class="creative-button">
+      Jelajahi Ekonomi Kreatif →
+    </a>
+  </div>
+
   <div class="detail" id="detail">
     <h2 id="districtName"></h2>
     <p id="districtText"></p>
+    <button class="close" onclick="closeDetail()">Tutup</button>
+  </div>
 
-<h3 class="heading-panel">Discover more</h3>
+  <div class="discover-section">
+    <h3 class="heading-panel">Discover More</h3>
     <div class="tags">
       <span class="tag">Wisata</span>
       <span class="tag">Budaya</span>
@@ -519,11 +579,10 @@ p, a, li, label {
       <span class="tag">Kerajinan</span>
       <span class="tag">UMKM</span>
     </div>
-
-    <button class="close" onclick="closeDetail()">Tutup</button>
   </div>
 
 </section>
+
 
 <section class="about" id="about">
   <h2>About TANBU EXPLORE</h2>
