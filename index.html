@@ -334,6 +334,59 @@ p, a, li, label {
   text-shadow: 0 1px 3px rgba(0,0,0,0.35);
 }
 
+/* PANEL BACKGROUND UNTUK TEKS */
+
+.text-panel {
+  display: table;
+  width: fit-content;
+  max-width: calc(100% - 30px);
+  box-sizing: border-box;
+  margin: 15px auto;
+  padding: 13px 20px;
+  border-radius: 22px;
+  background: rgba(8, 65, 54, 0.72);
+  border: 1px solid rgba(255,255,255,0.4);
+  box-shadow: 0 5px 18px rgba(0,0,0,0.22);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  color: white;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.65);
+}
+
+.text-panel h2,
+.text-panel p {
+  color: white;
+  margin: 5px 0;
+  text-align: center;
+  font-weight: 700;
+}
+
+.scroll-panel {
+  display: table;
+  margin: 15px auto;
+  padding: 12px 22px;
+  border-radius: 30px;
+  background: rgba(8, 65, 54, 0.72);
+  border: 1px solid rgba(255,255,255,0.4);
+  color: white;
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.6);
+}
+
+.heading-panel {
+  display: table;
+  margin: 15px 0;
+  padding: 12px 22px;
+  border-radius: 22px;
+  background: rgba(8, 65, 54, 0.75);
+  border: 1px solid rgba(255,255,255,0.4);
+  color: white;
+  font-weight: 700;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.6);
+}
+
 </style>
 </head>
 
@@ -412,20 +465,22 @@ p, a, li, label {
     </a>
   </div>
 
-  <p style="
-    text-align:center;
-    letter-spacing:2px;
-    font-size:11px;
-  ">SCROLL UNTUK MENJELAJAHI ↓</p>
+<p class="scroll-panel">
+  SCROLL UNTUK MENJELAJAHI ↓
+</p>
 </section>
 
 
 <section class="map-section" id="explore">
 
-  <div class="map-title">
+
+<div class="map-title">
+  <div class="text-panel">
     <h2>Explore the Map</h2>
     <p>Pilih bubble kecamatan untuk menjelajahi ceritanya.</p>
   </div>
+</div>
+
 
   <div class="map">
 
@@ -456,7 +511,7 @@ p, a, li, label {
     <h2 id="districtName"></h2>
     <p id="districtText"></p>
 
-    <h3>Discover more</h3>
+<h3 class="heading-panel">Discover more</h3>
     <div class="tags">
       <span class="tag">Wisata</span>
       <span class="tag">Budaya</span>
