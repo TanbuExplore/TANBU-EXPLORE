@@ -1,15 +1,15 @@
-
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Kusan Tengah | TANBU EXPLORE</title>
-<meta name="description" content="Jelajahi profil wilayah, kehidupan masyarakat, kebudayaan, dan potensi wisata Kecamatan Kusan Tengah, Tanah Bumbu.">
+<meta name="description" content="Jelajahi profil wilayah, kebudayaan, kehidupan masyarakat, dan potensi wisata Kecamatan Kusan Tengah, Tanah Bumbu.">
 
 <style>
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
 
 body {
   margin: 0;
@@ -92,6 +92,11 @@ header {
   margin-bottom: 6px;
 }
 
+.heading p {
+  color: #52645e;
+  line-height: 1.7;
+}
+
 .section-label {
   display: inline-block;
   background: #e0f3ed;
@@ -132,6 +137,11 @@ header {
   color: #145d4d;
 }
 
+.content p {
+  line-height: 1.8;
+  color: #52645e;
+}
+
 .details {
   background: #f1f8f5;
   padding: 14px;
@@ -143,6 +153,11 @@ header {
 
 .details ul {
   padding-left: 20px;
+  margin-bottom: 0;
+}
+
+.details li {
+  margin-bottom: 5px;
 }
 
 .sources {
@@ -176,10 +191,29 @@ footer a {
 }
 
 @media (max-width: 600px) {
-  .hero { padding: 60px 20px; }
-  .hero h1 { font-size: 29px; }
-  .item img { height: 210px; }
-  header { padding: 15px 5%; }
+  .hero {
+    padding: 60px 20px;
+  }
+
+  .hero h1 {
+    font-size: 29px;
+  }
+
+  .item img {
+    height: 210px;
+  }
+
+  header {
+    padding: 15px 5%;
+  }
+
+  .logo {
+    font-size: 18px;
+  }
+
+  .container {
+    width: 92%;
+  }
 }
 </style>
 </head>
@@ -195,7 +229,7 @@ footer a {
   <h1>Kusan Tengah</h1>
   <p>
     Mengenal perjalanan sebuah kecamatan, kehidupan
-    masyarakat agraris, serta pesona alam pesisir
+    masyarakat agraris, serta pesona alam dan perairan
     di Kabupaten Tanah Bumbu.
   </p>
 </section>
@@ -230,12 +264,12 @@ footer a {
   <p>
     Secara geografis, Kusan Tengah memiliki karakter
     wilayah yang beragam, mulai dari kawasan permukiman,
-    lahan pertanian, hingga wilayah pesisir yang
-    berhadapan dengan Laut Jawa.
+    lahan pertanian, sungai, hingga wilayah pesisir
+    yang berhadapan dengan Laut Jawa.
   </p>
 </section>
 
-<!-- IDENTITAS DAN GEOGRAFIS -->
+<!-- SEJARAH DAN GEOGRAFIS -->
 <section class="history">
   <h2>Sejarah dan Identitas Wilayah</h2>
 
@@ -277,6 +311,7 @@ footer a {
   </div>
 
   <p><b>13 desa di Kecamatan Kusan Tengah:</b></p>
+
   <p>
     Saring Sungai Bubu, Saring Sungai Binjai, Sepunggur,
     Serdangan, Satiung, Api-Api, Pakatellu, Manurung,
@@ -296,14 +331,17 @@ footer a {
   <h2>Kehidupan dan Aktivitas Masyarakat</h2>
   <p>
     Mengenal kehidupan masyarakat Kusan Tengah melalui
-    kegiatan pertanian dan kebersamaan warga.
+    kegiatan pertanian, kebersamaan warga, dan kehidupan
+    sosial masyarakat desa.
   </p>
 </section>
 
+<!-- PANEN RAYA -->
 <article class="item">
   <img
     src="https://mc.tanahbumbukab.go.id/wp-content/uploads/2024/11/WhatsApp-Image-2024-11-12-at-13.45.51.jpeg"
-    alt="Panen raya padi di Desa Manurung, Kecamatan Kusan Tengah">
+    alt="Panen raya padi di Desa Manurung, Kecamatan Kusan Tengah"
+    loading="lazy">
 
   <div class="caption">
     Dokumentasi kegiatan panen raya padi di Desa Manurung,
@@ -316,7 +354,7 @@ footer a {
     <p>
       Desa Manurung menjadi salah satu wilayah yang
       menggambarkan kuatnya aktivitas pertanian di
-      Kecamatan Kusan Tengah. Pada 11 November 2024,
+      Kecamatan Kusan Tengah. Pada November 2024,
       Pemerintah Kabupaten Tanah Bumbu melaksanakan
       kegiatan panen raya padi di desa tersebut.
     </p>
@@ -354,20 +392,125 @@ footer a {
   </div>
 </article>
 
+<!-- MASJID -->
+<article class="item">
+  <img
+    src="https://wartabanjar.com/wp-content/uploads/2024/03/IMG-20240319-WA0209.jpg"
+    alt="Dokumentasi kegiatan Safari Ramadan dan bantuan pembangunan Masjid Darul Muhtadin di Desa Batarang"
+    loading="lazy">
+
+  <div class="caption">
+    Dokumentasi Safari Ramadan dan penyerahan bantuan
+    pembangunan Masjid Darul Muhtadin, Desa Batarang.
+    Foto: Wartabanjar.com / Media Center Tanah Bumbu.
+  </div>
+
+  <div class="content">
+    <h3>Masjid Darul Muhtadin Desa Batarang</h3>
+
+    <p>
+      Masjid Darul Muhtadin yang berada di Desa Batarang
+      merupakan salah satu tempat ibadah masyarakat
+      di Kecamatan Kusan Tengah.
+    </p>
+
+    <p>
+      Keberadaan masjid menjadi bagian dari kehidupan
+      sosial dan keagamaan masyarakat. Selain sebagai
+      tempat melaksanakan ibadah, masjid juga memiliki
+      peran dalam mempererat hubungan antarwarga.
+    </p>
+
+    <p>
+      Masjid ini pernah menjadi lokasi perhatian
+      Pemerintah Kabupaten Tanah Bumbu dalam kegiatan
+      Safari Ramadan. Dalam kesempatan tersebut,
+      pemerintah daerah menyerahkan bantuan untuk
+      mendukung pembangunan masjid.
+    </p>
+
+    <div class="details">
+      <b>Informasi:</b>
+      <ul>
+        <li>Nama: Masjid Darul Muhtadin.</li>
+        <li>Lokasi: Desa Batarang.</li>
+        <li>Kecamatan: Kusan Tengah.</li>
+        <li>Peran: Tempat ibadah dan kegiatan keagamaan masyarakat.</li>
+      </ul>
+    </div>
+
+    <p class="note">
+      Foto merupakan dokumentasi kegiatan Safari Ramadan
+      dan bantuan pembangunan masjid, bukan foto khusus
+      tampak depan bangunan masjid.
+    </p>
+  </div>
+</article>
+
 <!-- PARIWISATA -->
 <section class="heading">
   <span class="section-label">02 · Pariwisata</span>
   <h2>Jelajahi Pesona Kusan Tengah</h2>
   <p>
-    Menelusuri potensi alam pesisir dan kawasan mangrove
-    yang menjadi salah satu daya tarik Desa Sepunggur.
+    Menelusuri potensi alam, kawasan perairan, dan
+    kehidupan masyarakat yang menjadi bagian dari
+    karakter Kecamatan Kusan Tengah.
   </p>
 </section>
 
+<!-- DANAU BIRU -->
+<article class="item">
+  <img
+    src="https://saringsungaibubu.gides.id/g/720x540-76-cover/a/5f71c5577b99827074cca8f872862eeb.jpg.webp"
+    alt="Danau Biru Saring Sungai Bubu, Kecamatan Kusan Tengah"
+    loading="lazy">
+
+  <div class="caption">
+    Danau Biru di Desa Saring Sungai Bubu.
+    Sumber: Website Desa Saring Sungai Bubu.
+  </div>
+
+  <div class="content">
+    <h3>Danau Biru Saring Sungai Bubu</h3>
+
+    <p>
+      Danau Biru merupakan salah satu tempat yang
+      tercantum dalam daftar tempat wisata Desa
+      Saring Sungai Bubu, Kecamatan Kusan Tengah.
+      Keberadaannya menambah ragam potensi alam
+      yang dapat dikenal dari wilayah ini.
+    </p>
+
+    <p>
+      Lokasinya berada di desa yang juga menjadi
+      pusat pemerintahan Kecamatan Kusan Tengah.
+      Danau ini dapat diperkenalkan sebagai salah
+      satu daya tarik alam setempat.
+    </p>
+
+    <div class="details">
+      <b>Informasi lokasi:</b>
+      <ul>
+        <li>Nama: Danau Biru.</li>
+        <li>Desa: Saring Sungai Bubu.</li>
+        <li>Kecamatan: Kusan Tengah.</li>
+        <li>Kabupaten: Tanah Bumbu.</li>
+      </ul>
+    </div>
+
+    <p class="note">
+      Informasi lokasi mengacu pada daftar tempat wisata
+      di website Desa Saring Sungai Bubu.
+    </p>
+  </div>
+</article>
+
+<!-- MANGROVE -->
 <article class="item">
   <img
     src="https://wartaberitaindonesia.com/wp-content/uploads/2025/10/Compress_20251016_002545_5689.jpg"
-    alt="Peninjauan kawasan pesisir Desa Sepunggur oleh perwakilan masyarakat dan pemerintah">
+    alt="Dokumentasi peninjauan kawasan pesisir Desa Sepunggur"
+    loading="lazy">
 
   <div class="caption">
     Dokumentasi peninjauan kawasan pesisir Desa Sepunggur,
@@ -380,9 +523,9 @@ footer a {
     <p>
       Desa Sepunggur memiliki kawasan hutan mangrove
       di wilayah pesisir Kecamatan Kusan Tengah.
-      Kawasan ini menawarkan perpaduan pemandangan
-      laut, vegetasi mangrove, serta kawasan tambak
-      ikan yang berada di sekitarnya.
+      Kawasan ini menawarkan perpaduan vegetasi
+      mangrove, pemandangan laut, serta kawasan
+      tambak ikan yang berada di sekitarnya.
     </p>
 
     <p>
@@ -407,7 +550,7 @@ footer a {
         <li>Pemandangan laut yang menghadap Gunung Jambangan.</li>
         <li>Kawasan tambak ikan di sekitar pesisir.</li>
         <li>Potensi pengenalan ekosistem mangrove.</li>
-        <li>Suasana alam pesisir yang masih memiliki potensi untuk dikembangkan.</li>
+        <li>Suasana alam pesisir yang berpotensi dikembangkan.</li>
       </ul>
     </div>
 
@@ -421,10 +564,76 @@ footer a {
   </div>
 </article>
 
+<!-- SUNGAI KUSAN DAN BALAP PERAHU -->
+<article class="item">
+  <img
+    src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Sungai_Kusan%2C_Tanah_Bumbu.jpg"
+    alt="Sungai Kusan dari Desa Salimuran, Tanah Bumbu"
+    loading="lazy">
+
+  <div class="caption">
+    Sungai Kusan dari Desa Salimuran, Tanah Bumbu.
+    Foto: Wadaihangit, Wikimedia Commons,
+    lisensi CC BY-SA 4.0.
+  </div>
+
+  <div class="content">
+    <h3>Sungai Kusan dan Lomba Balap Perahu Cis</h3>
+
+    <p>
+      Sungai Kusan merupakan salah satu kawasan
+      perairan yang memiliki peran penting bagi
+      kehidupan masyarakat di sekitar Kecamatan
+      Kusan Tengah dan Kusan Hilir.
+    </p>
+
+    <p>
+      Sungai ini juga menjadi bagian dari kegiatan
+      masyarakat Desa Salimuran. Salah satu kegiatan
+      menarik yang pernah diselenggarakan di kawasan
+      tersebut adalah Lomba Balap Perahu Cis.
+    </p>
+
+    <p>
+      Kegiatan tersebut diselenggarakan oleh Pemerintah
+      Desa Salimuran pada 5–6 Oktober 2024. Perlombaan
+      ini diikuti peserta dari sejumlah desa di
+      Kabupaten Tanah Bumbu dan Kabupaten Kotabaru.
+    </p>
+
+    <p>
+      Selain menjadi kegiatan hiburan masyarakat,
+      perlombaan tersebut diharapkan dapat menjadi
+      salah satu daya tarik wisata desa apabila
+      didukung pengembangan fasilitas dan akses
+      kawasan yang memadai.
+    </p>
+
+    <div class="details">
+      <b>Informasi kegiatan:</b>
+      <ul>
+        <li>Nama kegiatan: Lomba Balap Perahu Cis.</li>
+        <li>Lokasi: Sungai Kusan, Desa Salimuran.</li>
+        <li>Pelaksanaan: 5–6 Oktober 2024.</li>
+        <li>Penyelenggara: Pemerintah Desa Salimuran.</li>
+        <li>Peserta berasal dari wilayah Tanah Bumbu dan Kotabaru.</li>
+      </ul>
+    </div>
+
+    <p class="note">
+      Foto yang ditampilkan merupakan foto Sungai Kusan
+      dari Desa Salimuran, bukan dokumentasi langsung
+      perlombaan balap perahu.
+    </p>
+  </div>
+</article>
+
+<!-- PERTANIAN -->
 <article class="item">
   <img
     src="https://mc.tanahbumbukab.go.id/wp-content/uploads/2024/11/WhatsApp-Image-2024-11-12-at-13.45.51.jpeg"
-    alt="Hamparan persawahan dalam kegiatan panen raya Desa Manurung">
+    alt="Dokumentasi kegiatan panen raya padi di Desa Manurung"
+    loading="lazy">
 
   <div class="caption">
     Dokumentasi panen raya padi Desa Manurung.
@@ -438,15 +647,15 @@ footer a {
       Selain memiliki kawasan pesisir, Kusan Tengah
       juga mempunyai wilayah pertanian yang menjadi
       bagian penting dari kehidupan masyarakat.
-      Hamparan persawahan di Desa Manurung memperlihatkan
-      potensi alam yang mendukung kegiatan pertanian.
+      Desa Manurung merupakan salah satu wilayah
+      yang memiliki aktivitas pertanian padi.
     </p>
 
     <p>
-      Kawasan pertanian ini dapat menjadi bagian dari
-      pengenalan kehidupan pedesaan, terutama mengenai
-      proses budidaya padi, kegiatan panen, dan peran
-      petani dalam mendukung ketahanan pangan.
+      Kegiatan pertanian memperlihatkan hubungan
+      masyarakat dengan lingkungan sekitarnya,
+      mulai dari pengelolaan lahan, proses budidaya,
+      hingga masa panen.
     </p>
 
     <div class="details">
@@ -472,43 +681,84 @@ footer a {
 
   <p>
     Informasi mengenai Kecamatan Kusan Tengah disusun
-    berdasarkan sumber pemerintah dan pemberitaan
-    yang relevan.
+    berdasarkan sumber pemerintah, website desa,
+    dan pemberitaan yang relevan.
   </p>
 
   <ul>
     <li>
-      <a href="https://kec-kusantengah.tanahbumbukab.go.id/profil-kecamatan/" target="_blank" rel="noopener">
+      <a href="https://kec-kusantengah.tanahbumbukab.go.id/profil-kecamatan/"
+         target="_blank" rel="noopener">
         Profil Kecamatan Kusan Tengah — Pemerintah Kabupaten Tanah Bumbu
       </a>
     </li>
 
     <li>
-      <a href="https://pasal.id/peraturan/perda/perda-kab-tanah-bumbu-no-5-2020" target="_blank" rel="noopener">
+      <a href="https://pasal.id/peraturan/perda/perda-kab-tanah-bumbu-no-5-2020"
+         target="_blank" rel="noopener">
         Peraturan Daerah Kabupaten Tanah Bumbu Nomor 05 Tahun 2020
       </a>
     </li>
 
     <li>
-      <a href="https://mc.tanahbumbukab.go.id/amp/bupati-zairullah-hadiri-panen-raya-padi-di-desa-manurung-kusan-tengah/" target="_blank" rel="noopener">
+      <a href="https://mc.tanahbumbukab.go.id/amp/bupati-zairullah-hadiri-panen-raya-padi-di-desa-manurung-kusan-tengah/"
+         target="_blank" rel="noopener">
         Panen Raya Padi di Desa Manurung — Media Center Tanah Bumbu
       </a>
     </li>
 
     <li>
-      <a href="https://wartaberitaindonesia.com/h-hasanuddin-tinjau-pesisir-desa-sepunggur-miliki-potensi-besar-untuk-dikembangkan-jadi-destinasi-wisata/" target="_blank" rel="noopener">
+      <a href="https://saringsungaibubu.gides.id/"
+         target="_blank" rel="noopener">
+        Website Desa Saring Sungai Bubu
+      </a>
+    </li>
+
+    <li>
+      <a href="https://wartabanjar.com/wp-content/uploads/2024/03/IMG-20240319-WA0209.jpg"
+         target="_blank" rel="noopener">
+        Dokumentasi bantuan pembangunan Masjid Darul Muhtadin — Wartabanjar
+      </a>
+    </li>
+
+    <li>
+      <a href="https://wartabanjar.com/"
+         target="_blank" rel="noopener">
+        Pemberitaan Safari Ramadan dan bantuan pembangunan masjid — Wartabanjar
+      </a>
+    </li>
+
+    <li>
+      <a href="https://wartaberitaindonesia.com/h-hasanuddin-tinjau-pesisir-desa-sepunggur-miliki-potensi-besar-untuk-dikembangkan-jadi-destinasi-wisata/"
+         target="_blank" rel="noopener">
         Peninjauan Potensi Wisata Pesisir Desa Sepunggur — Warta Berita Indonesia
       </a>
     </li>
 
     <li>
-      <a href="https://www.genpikalsel.com/potensi-wisata-mangrove-di-desa-sepunggur-tanah-bumbu-pikat-dengan-pandangan-gunung-jambangan/" target="_blank" rel="noopener">
+      <a href="https://www.genpikalsel.com/potensi-wisata-mangrove-di-desa-sepunggur-tanah-bumbu-pikat-dengan-pandangan-gunung-jambangan/"
+         target="_blank" rel="noopener">
         Potensi Wisata Mangrove Desa Sepunggur — Genpi Kalsel
       </a>
     </li>
 
     <li>
-      <a href="https://dinkes.tanahbumbukab.go.id/wp-content/uploads/2025/12/PROFIL-KESEHATAN-2024-fix-lampiran.pdf" target="_blank" rel="noopener">
+      <a href="https://mc.tanahbumbukab.go.id/"
+         target="_blank" rel="noopener">
+        Informasi Lomba Balap Perahu Cis Desa Salimuran — Media Center Tanah Bumbu
+      </a>
+    </li>
+
+    <li>
+      <a href="https://commons.wikimedia.org/wiki/File:Sungai_Kusan,_Tanah_Bumbu.jpg"
+         target="_blank" rel="noopener">
+        Foto Sungai Kusan, Desa Salimuran — Wikimedia Commons
+      </a>
+    </li>
+
+    <li>
+      <a href="https://dinkes.tanahbumbukab.go.id/wp-content/uploads/2025/12/PROFIL-KESEHATAN-2024-fix-lampiran.pdf"
+         target="_blank" rel="noopener">
         Profil Kesehatan Kabupaten Tanah Bumbu Tahun 2024
       </a>
     </li>
@@ -534,4 +784,3 @@ footer a {
 
 </body>
 </html>
-
